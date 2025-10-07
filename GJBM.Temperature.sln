@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36518.9 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GJBM.Temperature", "GJBM.Temperature\GJBM.Temperature.csproj", "{8BED8CA0-F822-4A80-838D-769B8B495751}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GJBM.Temperatura.UnitTestMSTest", "GJBM.Temperatura.UnitTestMSTest\GJBM.Temperatura.UnitTestMSTest.csproj", "{9C7D7D3A-A5B0-4392-A0A0-05F12ADDB87D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{8BED8CA0-F822-4A80-838D-769B8B495751}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{8BED8CA0-F822-4A80-838D-769B8B495751}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{8BED8CA0-F822-4A80-838D-769B8B495751}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C7D7D3A-A5B0-4392-A0A0-05F12ADDB87D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C7D7D3A-A5B0-4392-A0A0-05F12ADDB87D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C7D7D3A-A5B0-4392-A0A0-05F12ADDB87D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C7D7D3A-A5B0-4392-A0A0-05F12ADDB87D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
